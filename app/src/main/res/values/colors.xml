@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores básicas -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Principal (Primary) -->
+    <color name="primary">#BD2B22</color>
+    <color name="primary_dark">#8B1E18</color>
+    <color name="primary_light">#E85C52</color>
+    <color name="primary_container">#FFDAD6</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#410002</color>
+
+    <!-- Paleta Secundária (Secondary) -->
+    <color name="secondary">#775652</color>
+    <color name="secondary_dark">#5D403C</color>
+    <color name="secondary_light">#946E69</color>
+    <color name="secondary_container">#FFDAD6</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#2C1512</color>
+
+    <!-- Paleta Terciária (Tertiary) -->
+    <color name="tertiary">#715B2E</color>
+    <color name="tertiary_dark">#554422</color>
+    <color name="tertiary_light">#8F7239</color>
+    <color name="tertiary_container">#F8DFA6</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#251A00</color>
+
+    <!-- Surface e Background -->
+    <color name="surface">#FFFBFF</color>
+    <color name="surface_variant">#F5DDDA</color>
+    <color name="on_surface">#201A19</color>
+    <color name="on_surface_variant">#534341</color>
+    <color name="background">#FFFBFF</color>
+    <color name="on_background">#201A19</color>
+
+    <!-- Surface Tonal -->
+    <color name="surface_tint">#BD2B22</color>
+    <color name="inverse_surface">#362F2E</color>
+    <color name="inverse_on_surface">#FBEEED</color>
+    <color name="inverse_primary">#FFB4AB</color>
+
+    <!-- Estados e Feedback -->
+    <color name="error">#BA1A1A</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#410002</color>
+
+    <!-- Outline -->
+    <color name="outline">#857370</color>
+    <color name="outline_variant">#D8C2BE</color>
+
+    <!-- Status Bar (mais escura que a primary) -->
+    <color name="status_bar">#8B1E18</color>
+
+    <!-- Cores específicas para elementos da UI -->
+    <color name="divider">#E0E0E0</color>
+    <color name="ripple">#BD2B2233</color>
+    <color name="shadow">#00000029</color>
+
+    <!-- Transparências úteis -->
+    <color name="primary_alpha_12">#BD2B221F</color>
+    <color name="primary_alpha_16">#BD2B2229</color>
+    <color name="primary_alpha_24">#BD2B223D</color>
+    <color name="black_alpha_54">#00000089</color>
+    <color name="black_alpha_38">#00000061</color>
+
+    <!-- Cores para tema escuro (Dark Theme) -->
+    <color name="primary_dark_theme">#FFB4AB</color>
+    <color name="primary_container_dark_theme">#93000A</color>
+    <color name="surface_dark_theme">#201A19</color>
+    <color name="background_dark_theme">#201A19</color>
+    <color name="on_surface_dark_theme">#EDE0DE</color>
+    <color name="status_bar_dark_theme">#000000</color>
+</resources>
